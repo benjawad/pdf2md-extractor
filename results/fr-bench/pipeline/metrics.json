@@ -1,0 +1,16 @@
+{
+  "model": "pdf2md-extractor (GPU run traces re-assembled on CPU with the native-grid fix, eval/trace_replay.py)",
+  "num_pages": 721,
+  "num_tests_non_baseline": 2318,
+  "passed": 1778,
+  "avg_result": 0.7670405522001725,
+  "by_category": {
+    "forms": 0.5437956204379562,
+    "graphics": 0.8356940509915014,
+    "handwritten": 0.4666666666666667,
+    "long_table": 0.7611940298507462,
+    "long_table2": 0.8021739130434783,
+    "multicolumn": 0.793939393939394,
+    "tiny_text": 0.8539765319426337
+  }
+}

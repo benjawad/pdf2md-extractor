@@ -1,0 +1,76 @@
+{
+  "model": "baseline_docling_only (strict 721p)",
+  "timestamp": "2026-12-06T22:56:50.097258+00:00",
+  "num_pages": 721,
+  "num_doc_processed": 705,
+  "num_tests_non_baseline": 2318,
+  "num_tests_total": 4636,
+  "avg_result": 0.451251078515962,
+  "avg_margin_2std": 0.02020984602524022,
+  "total_time_s": null,
+  "avg_time_per_page_s": null,
+  "by_category": {
+    "baseline": {
+      "mean": 0.9232096635030198,
+      "margin_2std": 0.011339555058042057,
+      "n": 2318
+    },
+    "forms": {
+      "mean": 0.072992700729927,
+      "margin_2std": 0.03137648360094755,
+      "n": 274
+    },
+    "graphics": {
+      "mean": 0.22662889518413598,
+      "margin_2std": 0.045159610419184634,
+      "n": 353
+    },
+    "handwritten": {
+      "mean": 0.006060606060606061,
+      "margin_2std": 0.01227871010176091,
+      "n": 165
+    },
+    "long_table": {
+      "mean": 0.5597014925373134,
+      "margin_2std": 0.08520492770930489,
+      "n": 134
+    },
+    "long_table2": {
+      "mean": 0.4391304347826087,
+      "margin_2std": 0.045845351944292345,
+      "n": 460
+    },
+    "multicolumn": {
+      "mean": 0.5333333333333333,
+      "margin_2std": 0.07976531140527986,
+      "n": 165
+    },
+    "tiny_text": {
+      "mean": 0.7561929595827901,
+      "margin_2std": 0.03157752447411387,
+      "n": 767
+    }
+  },
+  "by_type": {
+    "baseline": {
+      "mean": 0.9232096635030198,
+      "margin_2std": 0.011339555058042057,
+      "n": 2318
+    },
+    "order": {
+      "mean": 0.0,
+      "margin_2std": 0.0,
+      "n": 49
+    },
+    "present": {
+      "mean": 0.47972551466001245,
+      "margin_2std": 0.024410037972638625,
+      "n": 1603
+    },
+    "table": {
+      "mean": 0.4159159159159159,
+      "margin_2std": 0.03685314833130701,
+      "n": 666
+    }
+  }
+}

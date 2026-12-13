@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded benchmark data (see README, "Reproduce the evaluation")
+benchmark_fr_bench_pdf2md/data/
+
+# Run outputs (predictions, GPU traces, caches). Published numbers live in results/.
+benchmark_fr_bench_pdf2md/runs/
+pdf2md_extractor/runs/
+rag_extracted_*/
+output/
+tmp/
+
+# Documents: never commit PDFs you do not have the right to redistribute
+*.pdf

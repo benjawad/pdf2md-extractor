@@ -1,0 +1,28 @@
+{
+  "bench": "fr-bench-pdf2md",
+  "text_model": "lightonai/LightOnOCR-3-4B",
+  "figure_model": null,
+  "settings": {
+    "max_pixels": 5000000,
+    "mode": "pipeline",
+    "native_table_check": false,
+    "render": "plan",
+    "target_glyph_px": 22.0,
+    "pipeline": {
+      "tables": true,
+      "repair": true,
+      "figure_mode": "tagged",
+      "table_policy": "verified",
+      "steps": [
+        "hygiene",
+        "tables",
+        "figures",
+        "mdtables",
+        "norms",
+        "equations"
+      ],
+      "structure": false
+    }
+  },
+  "note": "Settings recorded in the manifest of the reported fr-bench GPU run. The native-grid table override was then disabled in code (table_pass.NATIVE_GRID_OVERRIDE = False) and the run's traces were re-assembled on CPU, giving results/fr-bench/pipeline."
+}

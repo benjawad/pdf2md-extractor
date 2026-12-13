@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf2md-extractor"
+version = "1.0.0"
+description = "PDF-to-Markdown extraction pipeline built around LightOnOCR-3-4B, Docling and the PDF's native text layer"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+  "pymupdf",
+  "pillow",
+  "rapidfuzz",
+  "beautifulsoup4",
+  "pydantic>=2",
+  "numpy",
+]
+
+[project.optional-dependencies]
+# GPU pipeline and benchmark runners (executed on Modal, L40S)
+gpu = ["modal", "huggingface_hub", "tqdm"]
+# fr-bench official evaluator
+eval = ["unidecode", "typing_extensions", "html-to-markdown", "huggingface_hub"]
+
+[tool.setuptools]
+packages = ["pdf2md_extractor", "pdf2md_extractor.eval", "pdf2md_extractor.components"]
